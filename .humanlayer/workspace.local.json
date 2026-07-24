@@ -1,0 +1,12 @@
+
+{
+	"pathTemplate": ".humanlayer/workspaces/{{TASKSLUG}}/{{REPOBASENAME}}",
+	"branchTemplate": "story/{{TASKSLUG}}",
+	"repos": [
+		{
+			"localPath": ".",
+			"description": "Musteryard",
+			"primary": true
+		}
+	]
+}
