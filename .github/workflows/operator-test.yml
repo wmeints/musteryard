@@ -1,8 +1,14 @@
-name: Tests
+name: Operator Tests
 
 on:
   push:
+    paths:
+      - packages/operator/**
+      - .github/workflows/operator-test.yml
   pull_request:
+    paths:
+      - packages/operator/**
+      - .github/workflows/operator-test.yml
 
 jobs:
   test:

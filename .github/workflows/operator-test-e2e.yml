@@ -1,8 +1,14 @@
-name: E2E Tests
+name: Operator E2E Tests
 
 on:
   push:
+    paths:
+      - packages/operator/**
+      - .github/workflows/operator-test-e2e.yml
   pull_request:
+    paths:
+      - packages/operator/**
+      - .github/workflows/operator-test-e2e.yml
 
 jobs:
   test-e2e:
