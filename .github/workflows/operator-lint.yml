@@ -1,8 +1,14 @@
-name: Lint
+name: Operator Lint
 
 on:
   push:
+    paths:
+      - packages/operator/**
+      - .github/workflows/operator-lint.yml
   pull_request:
+    paths:
+      - packages/operator/**
+      - .github/workflows/operator-lint.yml
 
 jobs:
   lint:
