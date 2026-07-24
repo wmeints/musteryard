@@ -15,9 +15,10 @@ jobs:
       - name: Setup Go
         uses: actions/setup-go@v5
         with:
-          go-version-file: go.mod
+          go-version-file: packages/operator/go.mod
 
       - name: Running Tests
+        working-directory: packages/operator
         run: |
           go mod tidy
           make test
